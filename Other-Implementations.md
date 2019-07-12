@@ -10,3 +10,4 @@
 | Darwin libc | appl | https://opensource.apple.com/source/Libc/Libc-1272.200.26/ |
 | ReactOS MSVCRT | crt | https://github.com/reactos/reactos/tree/master/sdk/lib/crt |
 | newlib | newl | https://www.sourceware.org/git/gitweb.cgi?p=newlib-cygwin.git;a=tree;f=newlib/libc |
+| dietlibc | diet | https://github.com/ensc/dietlibc/tree/master/lib |
