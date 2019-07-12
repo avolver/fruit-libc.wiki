@@ -8,3 +8,4 @@
 | FreeBSD libc | fbsd | https://svnweb.freebsd.org/base/head/lib/libc/ |
 | Redox relibc | redo | https://github.com/redox-os/relibc |
 | Darwin libc | appl | https://opensource.apple.com/source/Libc/Libc-1272.200.26/ |
+| ReactOS MSVCRT | crt | https://github.com/reactos/reactos/tree/master/sdk/lib/crt | 
