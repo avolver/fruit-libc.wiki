@@ -8,6 +8,7 @@
 | bionic | bio | https://android.googlesource.com/platform/bionic.git/+/refs/heads/master/libc/ |
 | FreeBSD libc | fbsd | https://svnweb.freebsd.org/base/head/lib/libc/ |
 | Minix libc | mnx | https://git.minix3.org/index.cgi?p=minix.git;a=tree;f=lib/libc; |
+| HelenOS libc | hln | https://github.com/HelenOS/helenos/tree/master/uspace/lib/c |
 | FreeDOS legacy | dos | http://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/devel/libs/clib/ |
 | Phantom libc | pht | https://github.com/dzavalishin/phantomuserland/tree/master/phantom/libc |
 | Redox relibc | redo | https://github.com/redox-os/relibc |
