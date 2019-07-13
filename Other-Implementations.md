@@ -2,6 +2,7 @@
 | -- | -- | -- |
 | musl | musl | https://git.musl-libc.org/cgit/musl/tree/ |
 | OpenBSD libc | obsd | http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/lib/libc/ |
+| 9front libc | p9 | https://code.9front.org/hg/plan9front/file/31c5e11c82f8/sys/src/libc |
 | glibc | gnu | https://sourceware.org/git/?p=glibc.git;a=tree |
 | cc65 libc | cc65 | https://github.com/cc65/cc65/tree/master/libsrc/common |
 | bionic | bio | https://android.googlesource.com/platform/bionic.git/+/refs/heads/master/libc/ |
