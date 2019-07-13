@@ -9,6 +9,7 @@
 | FreeBSD libc | fbsd | https://svnweb.freebsd.org/base/head/lib/libc/ |
 | Minix libc | mnx | https://git.minix3.org/index.cgi?p=minix.git;a=tree;f=lib/libc; |
 | FreeDOS legacy | dos | http://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/devel/libs/clib/ |
+| Phantom libc | pht | https://github.com/dzavalishin/phantomuserland/tree/master/phantom/libc |
 | Redox relibc | redo | https://github.com/redox-os/relibc |
 | Darwin libc | appl | https://opensource.apple.com/source/Libc/Libc-1272.200.26/ |
 | ReactOS MSVCRT | crt | https://github.com/reactos/reactos/tree/master/sdk/lib/crt |
