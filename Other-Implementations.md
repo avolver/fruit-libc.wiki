@@ -15,5 +15,6 @@
 | Darwin libc | appl | https://opensource.apple.com/source/Libc/Libc-1272.200.26/ |
 | Illumos | sun | https://github.com/illumos/illumos-gate/tree/master/usr/src/lib/libc |
 | ReactOS MSVCRT | crt | https://github.com/reactos/reactos/tree/master/sdk/lib/crt |
+| Wine MSVCRT | wine | https://source.winehq.org/git/wine.git/tree/refs/heads/master:/dlls/msvcrt |
 | newlib | newl | https://www.sourceware.org/git/gitweb.cgi?p=newlib-cygwin.git;a=tree;f=newlib/libc |
 | dietlibc | diet | https://github.com/ensc/dietlibc/tree/master/lib |
