@@ -18,3 +18,4 @@
 | Wine MSVCRT | wine | https://source.winehq.org/git/wine.git/tree/refs/heads/master:/dlls/msvcrt |
 | newlib | newl | https://www.sourceware.org/git/gitweb.cgi?p=newlib-cygwin.git;a=tree;f=newlib/libc |
 | dietlibc | diet | https://github.com/ensc/dietlibc/tree/master/lib |
+| Serenity | srn | https://github.com/SerenityOS/serenity/tree/master/Userland/Libraries/LibC |
